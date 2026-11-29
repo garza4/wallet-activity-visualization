@@ -79,3 +79,117 @@ h1 {
   opacity: 0.62;
   max-width: 70ch;
 }
+
+.lookup {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: end;
+  margin: 18px 0 4px;
+}
+
+.lookup label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.lookup-address {
+  flex: 1 1 280px;
+}
+
+.lookup-label {
+  font-family: "IBM Plex Mono", ui-monospace, monospace;
+  font-size: 11px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  opacity: 0.62;
+}
+
+.lookup select,
+.lookup input {
+  font: inherit;
+  color: inherit;
+  background: transparent;
+  border: 1px solid color-mix(in srgb, currentColor 35%, transparent);
+  border-radius: 999px;
+  padding: 8px 14px;
+}
+
+.lookup input {
+  width: 100%;
+}
+
+.lookup select {
+  min-width: 9.5rem;
+}
+
+.lookup button[type='submit'] {
+  font: inherit;
+  cursor: pointer;
+  border: 0;
+  border-radius: 999px;
+  padding: 9px 16px;
+  background: #f4efe6;
+  color: #1e1b16;
+}
+
+.lookup button:disabled {
+  cursor: progress;
+  opacity: 0.7;
+}
+
+body[data-theme='light'] .lookup button[type='submit'] {
+  background: #1e1b16;
+  color: #f4efe6;
+}
+
+.lookup select:focus-visible,
+.lookup input:focus-visible,
+.controls button:focus-visible,
+.more:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 2px;
+}
+
+.banner {
+  margin: 0 0 14px;
+  padding: 10px 12px;
+  border: 1px solid color-mix(in srgb, currentColor 28%, transparent);
+  border-radius: 12px;
+  font-size: 14px;
+  line-height: 1.45;
+  max-width: 78ch;
+}
+
+.banner[data-tone='danger'] {
+  border-color: #ef6d5e;
+  color: #ef6d5e;
+}
+
+body[data-theme='light'] .banner[data-tone='danger'] {
+  border-color: #b42318;
+  color: #b42318;
+}
+
+.status {
+  margin: 0 0 16px;
+  font-size: 14px;
+  opacity: 0.78;
+}
+
+.more {
+  margin-top: 16px;
+  font: inherit;
+  color: inherit;
+  background: transparent;
+  border: 1px solid currentColor;
+  border-radius: 999px;
+  padding: 8px 14px;
+  cursor: pointer;
+}
+
+.more:disabled {
+  cursor: progress;
+  opacity: 0.7;
+}

@@ -109,6 +109,12 @@ Pass `timeZone` (an IANA name such as `"UTC"`) to pin axis and ledger labels. Th
 
 In the Next.js app router, import the component from a client component. The package entry is marked with `'use client'`.
 
+## Sample app
+
+`npm run dev` opens a lookup page. Enter a `0x` address or an ENS name and pick a chain. The page reads recent native transfers, ERC-20 movements, and internal calls that moved the native coin from the public Blockscout index. No API key is required. The result is recent index pages, not a wallet's full history. Load earlier activity asks for the next pages.
+
+Chains in the picker are Ethereum, Optimism, Scroll, Unichain, and zkSync. ENS names are resolved on Ethereum and then looked up on the chain you picked. The built-in sample wallet is still on the page and does not use the network.
+
 ## Development
 
 ```bash
@@ -117,4 +123,4 @@ npm test
 npm run dev
 ```
 
-`npm run dev` opens the sample wallet. `npm run build` writes `dist/` with types and `dist/styles.css`.
+`npm run build` writes `dist/` with types and `dist/styles.css`. `npm run build:demo` writes the sample app to `demo/dist`.
