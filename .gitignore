@@ -1,0 +1,8 @@
+node_modules
+dist
+demo/dist
+.DS_Store
+*.local
+playwright-report
+test-results
+output
