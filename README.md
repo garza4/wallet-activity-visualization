@@ -4,6 +4,8 @@ React components for a crypto wallet's transfers and internal transactions. Ever
 
 The package is presentational. You pass the activity in. It does not talk to a chain.
 
+Live demo: [wallet-activity-visualization.onrender.com](https://wallet-activity-visualization.onrender.com/)
+
 ## Install
 
 ```bash
@@ -111,7 +113,7 @@ In the Next.js app router, import the component from a client component. The pac
 
 ## Sample app
 
-`npm run dev` opens a lookup page. Enter a `0x` address or an ENS name and pick a chain. The page reads recent native transfers, ERC-20 movements, and internal calls that moved the native coin from the public Blockscout index. No API key is required. The result is recent index pages, not a wallet's full history. Load earlier activity asks for the next pages.
+The [live demo](https://wallet-activity-visualization.onrender.com/) is a lookup page. `npm run dev` opens the same page locally. Enter a `0x` address or an ENS name and pick a chain. The page reads recent native transfers, ERC-20 movements, and internal calls that moved the native coin from the public Blockscout index. No API key is required. The result is recent index pages, not a wallet's full history. Load earlier activity asks for the next pages.
 
 Chains in the picker are Ethereum, Optimism, Scroll, Unichain, and zkSync. ENS names are resolved on Ethereum and then looked up on the chain you picked. The built-in sample wallet is still on the page and does not use the network.
 
